@@ -1,0 +1,6 @@
+.env 
+node_modules
+ca.pem 
+dist
+
+
